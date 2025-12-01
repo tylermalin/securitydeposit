@@ -74,7 +74,7 @@ const Home: NextPage = () => {
         <div className="bg-white rounded-2xl shadow-lg p-8 mb-8 border border-gray-200">
           <div className="max-w-4xl">
             <h2 className="text-2xl font-bold text-gray-900 mb-4">
-              Don't Send Your Security Deposit Into the Void
+              Don&apos;t Send Your Security Deposit Into the Void
             </h2>
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
               Instead of sending your security deposit into the void for the next 12-36 months, 
